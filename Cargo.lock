@@ -1550,14 +1550,14 @@ checksum = "007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433"
 
 [[package]]
 name = "ironroot"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "tempfile",
 ]
 
 [[package]]
 name = "ironroot-auth"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "argon2",
  "async-trait",
@@ -1577,18 +1577,18 @@ dependencies = [
 
 [[package]]
 name = "ironroot-cli"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "ironroot-core",
 ]
 
 [[package]]
 name = "ironroot-core"
-version = "0.2.2"
+version = "0.2.3"
 
 [[package]]
 name = "ironroot-dal"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "async-trait",
  "deadpool",
@@ -1604,7 +1604,7 @@ dependencies = [
 
 [[package]]
 name = "ironroot-dal-hiqlite"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "hiqlite",
  "thiserror 2.0.21",
@@ -1613,14 +1613,14 @@ dependencies = [
 
 [[package]]
 name = "ironroot-gui"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "ironroot-core",
 ]
 
 [[package]]
 name = "ironroot-log"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "file-rotate",
  "syslog",
@@ -1633,7 +1633,7 @@ dependencies = [
 
 [[package]]
 name = "ironroot-macros"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1642,11 +1642,11 @@ dependencies = [
 
 [[package]]
 name = "ironroot-mcp-example"
-version = "0.2.2"
+version = "0.2.3"
 
 [[package]]
 name = "ironroot-web"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "ironroot-core",
 ]
