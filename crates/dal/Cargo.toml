@@ -26,7 +26,7 @@ postgres = ["dep:sqlx-postgres"]
 sqlx-core = { version = "0.9", default-features = false, features = ["_rt-tokio", "_tls-rustls-ring-webpki"] }
 sqlx-mysql = { version = "0.9", default-features = false, optional = true }
 sqlx-postgres = { version = "0.9", default-features = false, optional = true }
-rusqlite = { version = "0.40", default-features = false, features = ["bundled"], optional = true }
+rusqlite = { version = "0.43", default-features = false, features = ["bundled"], optional = true }
 # Generic deadpool rather than `deadpool-sqlite`: that crate pins rusqlite
 # ^0.38, and rusqlite carries `links = "sqlite3"`, so pulling it in would force
 # a rusqlite downgrade that hiqlite 0.14 (which needs ^0.40) forbids. deadpool

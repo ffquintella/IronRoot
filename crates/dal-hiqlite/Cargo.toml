@@ -1,6 +1,6 @@
 [package]
 name = "ironroot-dal-hiqlite"
-version = "0.2.1"
+version = "0.2.2"
 edition = "2024"
 rust-version = "1.95"
 license = "MIT"
@@ -16,7 +16,7 @@ description = "Hiqlite (Raft-backed embedded SQLite) integration for ironroot-da
 # small `DalError` / `ExecResult` shapes are duplicated, intentionally.
 
 [dependencies]
-hiqlite = { version = "0.15", default-features = false, features = ["sqlite"] }
+hiqlite = { version = "0.17", default-features = false, features = ["sqlite", "ring"] }
 thiserror.workspace = true
 tracing.workspace = true
 

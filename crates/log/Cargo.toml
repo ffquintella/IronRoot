@@ -15,7 +15,7 @@ syslog = ["dep:syslog"]
 tracing.workspace = true
 tracing-subscriber.workspace = true
 tracing-appender = "0.2"
-file-rotate = "0.8"
+file-rotate = "0.9"
 thiserror.workspace = true
 syslog = { version = "7", optional = true }
 
